@@ -5,8 +5,7 @@
 // spinner d'envoi du formulaire de contact — la pulsation du logo, le
 // soulignement de nav et la flèche des CTA sont purement CSS (voir
 // effects.css) et n'ont pas besoin de logique ici. Fichier
-// indépendant de nav.js (menu burger, inchangé) et de consent.js (bandeau
-// cookies, inchangé). Suppression sans risque : retirer ce fichier + la
+// indépendant de nav.js (menu burger, inchangé). Suppression sans risque : retirer ce fichier + la
 // balise <script> correspondante dans build_site.py (page_shell) +
 // effects.css.
 (function () {

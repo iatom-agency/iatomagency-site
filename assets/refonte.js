@@ -1,7 +1,7 @@
 // refonte.js — animations de la vague "refonte accueil" (novembre 2026) :
 // titre mot par mot + soulignement, chiffres qui défilent, avant/après
 // interactif, étapes de la méthode qui s'allument. Fichier additif,
-// indépendant de effects.js / nav.js / consent.js : pour tout annuler,
+// indépendant de effects.js / nav.js : pour tout annuler,
 // retirer ce fichier, refonte.css et les balises correspondantes.
 (function () {
   "use strict";
