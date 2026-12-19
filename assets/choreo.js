@@ -164,7 +164,7 @@
       }, 0.2);
     });
 
-    var exclusP = ".iat-hero, .grid-cards-3, .iat-exemples-grille, .iat-faq, .iat-methode-etapes, .iat-avap, .iat-card, .iat-defile, form[name='contact'], .iat-note, .iat-sr, .iat-flottant, .cookie-banner";
+    var exclusP = ".iat-hero, .grid-cards-3, .iat-exemples-grille, .iat-faq, .iat-methode-etapes, .iat-avap, .iat-card, .iat-defile, form[name='contact'], .iat-note, .iat-sr, .iat-flottant";
     liste("main p").forEach(function (p) {
       if (p.closest(exclusP) || p.classList.contains("iat-note") || p.classList.contains("iat-sr")) return;
       p.setAttribute("data-ch", "p");

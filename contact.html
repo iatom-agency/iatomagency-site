@@ -131,10 +131,11 @@ window.__chTimer=window.setTimeout(function(){if(!window.__ch){d.classList.remov
       <h2 class="iat-heading iat-heading--h2" style="margin: 0px;">Réserver un créneau <em>directement</em></h2>
       <p class="iat-text iat-text--corps" style="margin: 0px;">Vous préférez choisir vous-même un horaire plutôt que d'attendre une réponse ? Prenez rendez-vous ci-dessous pour un échange de 45 minutes, aux disponibilités affichées en temps réel.</p>
     </div>
-    <div class="iat-booking-frame">
-      <!-- Google Calendar Appointment Scheduling begin -->
-<iframe src="https://calendar.google.com/calendar/appointments/schedules/AcZssZ3hga0Ec7mykqFEoW8uOXSiy1QiskEpRnJN0eufmSe49OiPd_utQh5ajTtq4hc56D9JvqtlxGmZ?gv=true" style="border: 0" width="100%" height="600" frameborder="0"></iframe>
-<!-- end Google Calendar Appointment Scheduling -->
+    <!-- Agenda Google : l'iframe n'est créée qu'après un clic sur « Afficher l'agenda » (assets/agenda.js), aucun cookie Google avant ce clic. -->
+    <div class="iat-booking-frame iat-booking-frame--attente" id="agenda-reservation" data-agenda-src="https://calendar.google.com/calendar/appointments/schedules/AcZssZ3hga0Ec7mykqFEoW8uOXSiy1QiskEpRnJN0eufmSe49OiPd_utQh5ajTtq4hc56D9JvqtlxGmZ?gv=true">
+      <p class="iat-text iat-text--petit" style="margin: 0px;">Cet agenda est fourni par Google : à son affichage, Google peut déposer ses propres cookies sur votre appareil. <a class="iat-link" href="politique-confidentialite.html">En savoir plus</a>.</p>
+      <div><button type="button" id="agenda-afficher" class="iat-button iat-button--primary" aria-controls="agenda-reservation">Afficher l'agenda</button></div>
+      <noscript><p class="iat-text iat-text--petit" style="margin: 0px;">Sans JavaScript : <a class="iat-link" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ3hga0Ec7mykqFEoW8uOXSiy1QiskEpRnJN0eufmSe49OiPd_utQh5ajTtq4hc56D9JvqtlxGmZ?gv=true" target="_blank" rel="noopener">ouvrir l'agenda de réservation sur Google</a> (nouvel onglet).</p></noscript>
     </div>
   </div>
 
@@ -157,18 +158,11 @@ window.__chTimer=window.setTimeout(function(){if(!window.__ch){d.classList.remov
       </div>
     </div>
   </div>
-  <div style="padding: 16px 80px; border-top: 1px solid var(--iat-bordure); font-family: var(--iat-font-mono); font-size: 12px; color: var(--iat-gris-texte);">© 2026 IATom Agency. Tous droits réservés.<button type="button" id="cookie-manage" class="cookie-manage-link">Gérer les cookies</button></div></div>
-</div>
-<div id="cookie-banner" class="cookie-banner" hidden>
-  <p class="cookie-banner__text">Ce site utilise Google Analytics pour mesurer sa fréquentation. Ces cookies ne sont déposés qu'avec votre accord. <a href="politique-confidentialite.html">En savoir plus</a>.</p>
-  <div class="cookie-banner__actions">
-    <button type="button" id="cookie-refuse" class="iat-button iat-button--secondary">Refuser</button>
-    <button type="button" id="cookie-accept" class="iat-button iat-button--primary">Accepter</button>
-  </div>
+  <div style="padding: 16px 80px; border-top: 1px solid var(--iat-bordure); font-family: var(--iat-font-mono); font-size: 12px; color: var(--iat-gris-texte);">© 2026 IATom Agency. Tous droits réservés.</div></div>
 </div>
 <script src="assets/nav.js" defer></script>
-<script src="assets/consent.js" defer></script>
 <script src="assets/effects.js" defer></script>
+<script src="assets/agenda.js" defer></script>
 <script src="assets/survol.js" defer></script>
 <script src="assets/choreo.js" defer></script>
 </body>
